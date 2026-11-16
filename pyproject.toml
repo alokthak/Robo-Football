@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robo-football"
+version = "0.1.0"
+description = "A turn-based football game and adversarial search benchmark"
+requires-python = ">=3.9"
+
+[project.scripts]
+robo-football = "robo_football.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
