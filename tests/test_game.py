@@ -52,6 +52,15 @@ class GameTests(unittest.TestCase):
         defense = replace(initial_state(), turn=1)
         self.assertNotIn(Move("reposition", 5, (4, 2)), legal_moves(defense))
 
+    def test_blocked_carrier_forces_skip(self):
+        state = position(p3=(0, 0), p1=(2, 3), p4=(2, 4),
+                         p6=(0, 1), p7=(1, 0), p8=(1, 1))
+        self.assertEqual(legal_moves(state), ())
+        (skip,) = choices(state)
+        after = apply_move(state, skip)
+        self.assertEqual(skip.kind, "skip")
+        self.assertEqual(after, replace(state, turn=1, remaining=4))
+
     def test_random_match_alternates_and_ends_at_budget(self):
         rng = random.Random(17)
         state = initial_state()

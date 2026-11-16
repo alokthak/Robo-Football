@@ -142,4 +142,4 @@ def render(state):
         team = "AB"[player // 5]
         board[row][col] = f"{team}{player % 5}{'*' if player == state.carrier else ' '}"
     header = f"A {state.score[0]}–{state.score[1]} B | {'AB'[state.turn]} to move | {state.remaining} turns left"
-    return "\n".join([header] + [" ".join(row) for row in board])
+    return "\n".join([header] + [" ".join(row).rstrip() for row in board])

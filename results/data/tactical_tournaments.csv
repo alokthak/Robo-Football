@@ -1,0 +1,6 @@
+matchup,games,wins,losses,draws,win_pct,loss_pct,draw_pct,left_ms,right_ms,left_shots,right_shots,left_turnovers,right_turnovers
+greedy vs search,20,2,5,13,10.0,25.0,65.0,0.026,0.441,2,5,25,23
+heuristic comparison,20,2,2,16,10.0,10.0,80.0,1.651,2.200,3,2,78,77
+depth 2 vs 1,20,5,2,13,25.0,10.0,65.0,0.440,0.027,5,2,23,25
+depth 3 vs 1,20,6,2,12,30.0,10.0,60.0,2.425,0.028,6,2,51,55
+depth 3 vs 2,20,3,2,15,15.0,10.0,75.0,1.570,0.279,3,20,108,92

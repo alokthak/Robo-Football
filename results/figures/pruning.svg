@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 375" role="img">
+<title>Expanded nodes by search depth on two positions</title>
+<rect width="760" height="375" fill="white"/>
+<g font-family="sans-serif" font-size="14" fill="#263648">
+<text x="385" y="22" text-anchor="middle">Expanded nodes by search depth (log scale)</text>
+<text x="200" y="44" text-anchor="middle">kickoff + 4</text>
+<path d="M60,280.0 h280" stroke="#d4dbe4"/>
+<text x="52" y="284.0" text-anchor="end">1</text>
+<path d="M60,205.00000000000003 h280" stroke="#d4dbe4"/>
+<text x="52" y="209.00000000000003" text-anchor="end">10</text>
+<path d="M60,130.0 h280" stroke="#d4dbe4"/>
+<text x="52" y="134.0" text-anchor="end">100</text>
+<path d="M60,55.0 h280" stroke="#d4dbe4"/>
+<text x="52" y="59.0" text-anchor="end">1000</text>
+<text x="75" y="302" text-anchor="middle">1</text>
+<text x="158" y="302" text-anchor="middle">2</text>
+<text x="241" y="302" text-anchor="middle">3</text>
+<text x="324" y="302" text-anchor="middle">4</text>
+<polyline points="75,280.0 158,216.61764699893075 241,127.79621667360927 324,68.93143032010599" fill="none" stroke="#c06019" stroke-width="2"/>
+<circle cx="75" cy="280.0" r="4" fill="#c06019"/>
+<circle cx="158" cy="216.61764699893075" r="4" fill="#c06019"/>
+<circle cx="241" cy="127.79621667360927" r="4" fill="#c06019"/>
+<circle cx="324" cy="68.93143032010599" r="4" fill="#c06019"/>
+<polyline points="75,280.0 158,216.61764699893075 241,152.5772496747986 324,102.87041229868052" fill="none" stroke="#2467c0" stroke-width="2"/>
+<circle cx="75" cy="280.0" r="4" fill="#2467c0"/>
+<circle cx="158" cy="216.61764699893075" r="4" fill="#2467c0"/>
+<circle cx="241" cy="152.5772496747986" r="4" fill="#2467c0"/>
+<circle cx="324" cy="102.87041229868052" r="4" fill="#2467c0"/>
+<text x="565" y="44" text-anchor="middle">kickoff + 7</text>
+<path d="M425,280.0 h280" stroke="#d4dbe4"/>
+<text x="417" y="284.0" text-anchor="end">1</text>
+<path d="M425,205.00000000000003 h280" stroke="#d4dbe4"/>
+<text x="417" y="209.00000000000003" text-anchor="end">10</text>
+<path d="M425,130.0 h280" stroke="#d4dbe4"/>
+<text x="417" y="134.0" text-anchor="end">100</text>
+<path d="M425,55.0 h280" stroke="#d4dbe4"/>
+<text x="417" y="59.0" text-anchor="end">1000</text>
+<text x="440" y="302" text-anchor="middle">1</text>
+<text x="523" y="302" text-anchor="middle">2</text>
+<text x="606" y="302" text-anchor="middle">3</text>
+<text x="689" y="302" text-anchor="middle">4</text>
+<polyline points="440,280.0 523,212.26825097560422 606,131.32965752203236 689,66.61764699893072" fill="none" stroke="#c06019" stroke-width="2"/>
+<circle cx="440" cy="280.0" r="4" fill="#c06019"/>
+<circle cx="523" cy="212.26825097560422" r="4" fill="#c06019"/>
+<circle cx="606" cy="131.32965752203236" r="4" fill="#c06019"/>
+<circle cx="689" cy="66.61764699893072" r="4" fill="#c06019"/>
+<polyline points="440,280.0 523,212.26825097560422 606,155.29316262388195 689,100.02447088892215" fill="none" stroke="#2467c0" stroke-width="2"/>
+<circle cx="440" cy="280.0" r="4" fill="#2467c0"/>
+<circle cx="523" cy="212.26825097560422" r="4" fill="#2467c0"/>
+<circle cx="606" cy="155.29316262388195" r="4" fill="#2467c0"/>
+<circle cx="689" cy="100.02447088892215" r="4" fill="#2467c0"/>
+<text x="385" y="326" text-anchor="middle">Search depth (plies)</text>
+<path d="M270,352 h24" stroke="#c06019" stroke-width="3"/>
+<text x="302" y="357">minimax</text>
+<path d="M390,352 h24" stroke="#2467c0" stroke-width="3"/>
+<text x="422" y="357">alpha-beta</text>
+</g></svg>

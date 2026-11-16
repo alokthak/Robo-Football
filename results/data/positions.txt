@@ -1,0 +1,17 @@
+kickoff + 4
+A 0–0 B | A to move | 76 turns left
+ .  A3* A0   .   .
+A1   .   .   .  A2
+ .  B3   .  A4   .
+B1   .   .  B4   .
+ .   .   .   .  B2
+ .   .  B0   .   .
+
+kickoff + 7
+A 0–0 B | B to move | 73 turns left
+ .  A0   .   .  A2
+A1   .   .   .   .
+ .   .   .   .   .
+A3  B3   .  B4  A4
+ .   .   .   .  B2
+ .  B1* B0   .   .
